@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lowen Fleming | Sports Graphic Design & Photography</title>
+
+  <style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #f9fafb;
+    --card: #f9fafb;
+    --accent: #111827; /* near-black */
+    --accent-soft: rgba(17, 24, 39, 0.06);
+    --text: #111827;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --radius: 14px;
+    --shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+    --max-width: 1120px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+      sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  .page-wrap {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1.2rem 1.4rem 4rem;
+  }
+
+  /* Header / Nav */
+
+  .site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 0 0.9rem;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .logo-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+    background: #ffffff;
+  }
+
+  .logo-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.05rem;
+  }
+
+  .logo-text span:first-child {
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+  }
+
+  .logo-text span:last-child {
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+  }
+
+  .nav-links a {
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    color: var(--muted);
+    transition: 0.16s ease;
+    border: 1px solid transparent;
+  }
+
+  .nav-links a:hover {
+    color: var(--accent);
+    border-color: var(--border);
+    background: #f3f4f6;
+  }
+
+  .nav-links a.nav-cta {
+    background: #111827;
+    color: #ffffff;
+    font-weight: 600;
+    border-color: #111827;
+  }
+
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 20px;
+    height: 2px;
+    background: #111827;
+    border-radius: 999px;
+  }
+
+  /* Layout */
+
+  main {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    margin-top: 1.2rem;
+  }
+
+  section {
+    scroll-margin-top: 5rem;
+  }
+
+  /* Hero */
+
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 2.6rem;
+    align-items: center;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.16rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: #ffffff;
+    font-size: 0.74rem;
+    color: var(--muted);
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  .eyebrow-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: #111827;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.1rem, 4vw, 2.8rem);
+    line-height: 1.1;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero h1 span.highlight {
+    color: #000000;
+  }
+
+  .hero p.lead {
+    color: var(--muted);
+    max-width: 34rem;
+    font-size: 0.98rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .pill {
+    padding: 0.26rem 0.75rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    background: #ffffff;
+  }
+
+  .pill-accent {
+    border-color: #111827;
+    color: #111827;
+  }
+
+  .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    align-items: center;
+  }
+
+  .btn {
+    padding: 0.6rem 1.15rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    border: 1px solid transparent;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    justify-content: center;
+    transition: 0.16s ease;
+  }
+
+  .btn-primary {
+    background: #111827;
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  .btn-primary:hover {
+    opacity: 0.9;
+  }
+
+  .btn-ghost {
+    border-color: var(--border);
+    color: var(--accent);
+    background: #ffffff;
+  }
+
+  .btn-ghost:hover {
+    background: #f3f4f6;
+  }
+
+  .hero-meta {
+    display: flex;
+    gap: 1.1rem;
+    margin-top: 1.2rem;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+    color: var(--muted);
+  }
+
+  .hero-meta span strong {
+    display: block;
+    font-size: 1rem;
+    color: var(--accent);
+    margin-bottom: 0.1rem;
+  }
+
+  .hero-right {
+    position: relative;
+  }
+
+  .hero-card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .hero-main-image {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    aspect-ratio: 4/3;
+    background: #e5e7eb;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0.7rem;
+    position: relative;
+  }
+
+  .hero-main-image-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    background-image: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.05)
+      ),
+      url("images/1k.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 0.7rem;
+    color: #f9fafb;
+    font-size: 0.78rem;
+  }
+
+  .hero-main-image-inner span {
+    background: rgba(15, 23, 42, 0.7);
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+  }
+
+  .hero-badge {
+    position: absolute;
+    top: 0.7rem;
+    right: 0.7rem;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 999px;
+    padding: 0.25rem 0.7rem;
+    border: 1px solid var(--border);
+    font-size: 0.72rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--muted);
+  }
+
+  .hero-badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: #111827;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 0.7rem;
+    margin-top: 0.7rem;
+    font-size: 0.74rem;
+  }
+
+  .hero-chip {
+    flex: 1;
+    border-radius: 999px;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid var(--border);
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+  }
+
+  .hero-chip strong {
+    color: var(--accent);
+    font-size: 0.82rem;
+  }
+
+  /* Section headers */
+
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+
+  .section-sub {
+    font-size: 0.84rem;
+    color: var(--muted);
+    max-width: 26rem;
+  }
+
+  /* Portfolio */
+
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+  }
+
+  .filter-btn {
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    padding: 0.24rem 0.75rem;
+    background: #ffffff;
+    color: var(--muted);
+    cursor: pointer;
+    transition: 0.16s ease;
+  }
+
+  .filter-btn.active,
+  .filter-btn:hover {
+    border-color: #111827;
+    color: #111827;
+    background: var(--accent-soft);
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+
+  .project-card {
+    background: var(--card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    position: relative;
+    transition: transform 0.16s ease, box-shadow 0.16s ease,
+      border-color 0.16s ease;
+  }
+
+  .project-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+    border-color: #111827;
+  }
+
+  .project-thumb {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .project-thumb img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .project-card:hover img {
+    transform: scale(1.03);
+  }
+
+  .project-tag {
+    position: absolute;
+    bottom: 0.6rem;
+    left: 0.6rem;
+    padding: 0.18rem 0.6rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid var(--border);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.11em;
+    color: var(--muted);
+  }
+
+  .project-body {
+    padding: 0.8rem 0.85rem 0.85rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+  }
+
+  .project-title {
+    font-weight: 600;
+    font-size: 0.96rem;
+  }
+
+  .project-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--muted);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+  }
+
+  .project-link {
+    font-size: 0.8rem;
+    color: #111827;
+    margin-top: 0.1rem;
+  }
+
+  .hidden {
+    display: none !important;
+  }
+
+  /* About */
+
+  .about {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 2rem;
+  }
+
+  .about p {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+
+  .about-pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 0.7rem;
+    font-size: 0.76rem;
+  }
+
+  .about-pill {
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    padding: 0.18rem 0.6rem;
+    color: var(--muted);
+    background: #ffffff;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
+    margin-top: 0.9rem;
+  }
+
+  .about-card {
+    padding: 0.8rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: #ffffff;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  .about-card strong {
+    display: block;
+    font-size: 0.86rem;
+    color: var(--accent);
+    margin-bottom: 0.25rem;
+  }
+
+  /* Contact */
+
+  .contact {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 1.8rem;
+    align-items: center;
+  }
+
+  .contact-card {
+    border-radius: var(--radius);
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+
+  .contact-card strong {
+    color: var(--accent);
+  }
+
+  .contact-row {
+    margin-top: 0.9rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.7rem;
+    font-size: 0.82rem;
+  }
+
+  .contact-chip {
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    padding: 0.3rem 0.7rem;
+    background: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  .contact-chip span.label {
+    color: var(--muted);
+  }
+
+  .contact-chip span.value {
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  .contact-form {
+    display: grid;
+    gap: 0.7rem;
+    font-size: 0.85rem;
+  }
+
+  .field {
+    display: grid;
+    gap: 0.2rem;
+  }
+
+  .field label {
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+
+  .field input,
+  .field textarea {
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #ffffff;
+    padding: 0.55rem 0.7rem;
+    color: var(--text);
+    font: inherit;
+    resize: vertical;
+    min-height: 40px;
+  }
+
+  .field input:focus,
+  .field textarea:focus {
+    outline: none;
+    border-color: #111827;
+  }
+
+  .contact-hint {
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-top: 0.25rem;
+  }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.78rem;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+  }
+
+  footer a {
+    color: #111827;
+    font-weight: 500;
+  }
+
+  /* Responsive */
+
+  @media (max-width: 850px) {
+    .hero {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-right {
+      order: -1;
+    }
+
+    .projects-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about,
+    .contact {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .page-wrap {
+      padding-inline: 1rem;
+    }
+
+    .nav-links {
+      position: absolute;
+      right: 1.1rem;
+      top: 3.1rem;
+      flex-direction: column;
+      align-items: flex-start;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 0.6rem 0.6rem;
+      border: 1px solid var(--border);
+      display: none;
+    }
+
+    .nav-links.show {
+      display: flex;
+    }
+
+    .menu-toggle {
+      display: flex;
+    }
+
+    .projects-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-meta {
+      flex-wrap: wrap;
+    }
+
+    .contact-row {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
+
+</head>
+
+<body>
+  <div class="page-wrap">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="logo">
+        <div class="logo-mark">LF</div>
+        <div class="logo-text">
+          <span>Lowen Fleming</span>
+          <span>Sports Design & Photography</span>
+        </div>
+      </div>
+
+      <nav>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </div>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#work">Portfolio</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            SPORTS-FOCUSED VISUALS • GTA AREA
+          </div>
+
+          <h1>
+            Sports <span class="highlight">graphics & photos</span>
+            built to hype fans and elevate brands.
+          </h1>
+
+          <p class="lead">
+            I create sports graphics and in-game photography for
+            teams, athletes, and brands. From social media posters to game-day
+            photo coverage, everything is designed to feel memorable
+            
+          </p>
+
+          <div class="hero-tags">
+            <span class="pill pill-accent">Social media graphics</span>
+            <span class="pill">Game-day photo coverage</span>
+            <span class="pill">All sports</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">
+              View Selected Work →
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              Book a project
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span><strong>100+</strong> Projects</span>
+            <span><strong>20+</strong> Leagues</span>
+            <span><strong>Toronto</strong> • Available Remote</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-card">
+            <div class="hero-main-image">
+              <div class="hero-main-image-inner">
+                <span>Featured: Gameday graphics & in-arena photography</span>
+              </div>
+              <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                In game photos • Same-day edits
+              </div>
+            </div>
+
+            <div class="hero-stats">
+              <div class="hero-chip">
+                <span>Deliverables</span>
+                <strong>Graphics + Photos</strong>
+              </div>
+              <div class="hero-chip">
+                <span>Turnaround</span>
+                <strong>24–48 hrs</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio -->
+      <section id="work">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Selected Work</h2>
+            <p class="section-sub">
+              Here is some of my recent work
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="graphics">Graphic Design</button>
+          <button class="filter-btn" data-filter="photo">Photography</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- PROJECT 1 -->
+         <article class="project-card" data-category="graphics">
+  <div class="project-thumb">
+    <img src="images/canadaecuador.jpg"
+         alt="Toronto Marlies gameday graphic designed by designedbylowen." />
+    <span class="project-tag">Graphic Design</span>
+  </div>
+  <div class="project-body">
+    <h3 class="project-title">Canada VS Ecuador Graphic</h3>
+    <p>
+      Gameday graphic inspired by the Canadian Men's Soccer team playing against Ecuador
+    </p>
+    <div class="project-meta">
+      <span>Instagram</span>
+      <span>Photoshop</span>
+    </div>
+    <a class="project-link"
+       href="https://www.instagram.com/p/DQ-NutBkg_h/"
+       target="_blank" rel="noopener">
+      View on Instagram →
+    </a>
+  </div>
+</article>
+
+
+          <!-- PROJECT 2 -->
+          <article class="project-card" data-category="photo">
+            <div class="project-thumb">
+              <img src="images/nth.jpg" alt="Courtside basketball action shot with motion blur." />
+              <span class="project-tag">Photography</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">NTH</h3>
+              <p>
+                One of the photos taken for the U16 AA NTH team. 
+              </p>
+              <div class="project-meta">
+                <span>In-Arena</span>
+                <span>Lightroom</span>
+              </div>
+              <a class="project-link"
+       href="https://https://www.instagram.com/p/DFqh7TsySWY/?img_index=1"
+       target="_blank" rel="noopener">
+      View on Instagram →
+    </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article class="project-card" data-category="graphics">
+            <div class="project-thumb">
+              <img src="images/peytonwebsite.jpg"
+                alt="Player announcement graphic with clean layout and big typography." />
+              <span class="project-tag">Graphic Design</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Committment Post</h3>
+              <p>
+                Committment graphic done for my sister.
+              </p>
+              <div class="project-meta">
+                <span>Instagram</span>
+                <span>Photoshop</span>
+              </div>
+              <a class="project-link"
+       href="https://www.instagram.com/p/DL8yzVEo_D0/"
+       target="_blank" rel="noopener">
+      View on Instagram →
+    </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 4 -->
+          <article class="project-card" data-category="photo">
+            <div class="project-thumb">
+              <img src="images/bruins.jpg"
+                alt="Hockey goalie making a save with dramatic arena lighting." />
+              <span class="project-tag">Photography</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Scarborough Bruins</h3>
+              <p>
+                One of the photos taken for the U16 AA Scarborough Bruins.
+              </p>
+              <div class="project-meta">
+                
+                <span>In-Arena · Photoshop</span>
+              </div>
+              <a class="project-link"
+       href="https://www.instagram.com/p/DBxPtwTIJ-3/?img_index=1"
+       target="_blank" rel="noopener">
+      View on Instagram →
+    </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 5 -->
+          <article class="project-card" data-category="graphics">
+            <div class="project-thumb">
+              <img src="images/desert.jpg"
+                alt="Playoff campaign graphic with bold headline and textures." />
+              <span class="project-tag">Graphic Design</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Tournament Graphic</h3>
+              <p>
+                Soccer tournament infographic done for the Phoenix Cup company.
+              </p>
+              <div class="project-meta">
+              
+                <span>Instagram · Photoshop</span>
+              </div>
+              <a class="project-link"
+       href="https://www.instagram.com/p/DFtdLQIScTG/?img_index=1"
+       target="_blank" rel="noopener">
+      View on Instagram →
+    </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 6 -->
+          <article class="project-card" data-category="photo">
+            <div class="project-thumb">
+              <img src="images/copetti.jpg"
+                alt="Wide crowd shot showing arena atmosphere and fans." />
+              <span class="project-tag">Photography</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Durham West Junior</h3>
+              <p>
+                One of the photos taken for the Junior Durham West Lightning.
+              </p>
+              <div class="project-meta">
+                <span>Instagram</span>
+                <span>Lightroom</span>
+              </div>
+              <a class="project-link"
+       href="https://www.instagram.com/p/DBukC0SvQYE/?img_index=1"
+       target="_blank" rel="noopener">
+      View on Instagram →
+    </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">About</h2>
+            <p class="section-sub">
+            
+            </p>
+          </div>
+        </div>
+
+        <div class="about">
+          <div>
+            <p>
+              I’m <strong>Lowen Fleming</strong>, a sports-focused graphic designer based in
+              Toronto. I combine graphic design and photography to build complete
+              visual packages for teams, athletes, and sports brands.
+            </p>
+            <p style="margin-top: 0.7rem;">
+              I started posting on social media in 2020, when i was in the ninth grade.
+              Since then, ive grown my account to have reached hundreds of thousands of 
+              people worldwide, and have had the chance to work for sports teams and brands
+              all over the world.
+            </p>
+
+            <div class="about-pill-row">
+              <span class="about-pill">Game-day coverage</span>
+              <span class="about-pill">Template systems</span>
+              <span class="about-pill">Social media packages</span>
+              <span class="about-pill">Brand-aligned visuals</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="about-grid">
+              <div class="about-card">
+                <strong>What I deliver</strong>
+                <p>
+                  Ready-to-post graphics, full photo galleries, and layered files
+                  so your team can reuse and update designs.
+                </p>
+              </div>
+              <div class="about-card">
+                <strong>How I work</strong>
+                <p>
+                  Remote or in-person in the GTA, with clear timelines, shared
+                  folders, and quick communication on edits.
+                </p>
+              </div>
+              <div class="about-card">
+                <strong>Tools</strong>
+                <p>Adobe Photoshop, Lightroom.</p>
+              </div>
+              <div class="about-card">
+                <strong>Clients & roles</strong>
+                <p>
+                  Teams, athletes, sports brands, and event organizers needing
+                  visuals for campaigns or seasons.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Let’s work together</h2>
+            <p class="section-sub">
+              Use the form or email to reach out about a project, season-long
+              coverage, or ongoing content.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact">
+          <div class="contact-card">
+            <strong>Project fit</strong>
+            <p>
+              Best fits include teams and brands that need a mix of graphics and
+              photography throughout a season — gamedays, announcements, and
+              hype content.
+            </p>
+
+            <div class="contact-row">
+              <div class="contact-chip">
+                <span class="label"></span>
+                <span class="value">
+                  <!-- Replace with your real email -->
+                  <a href="mailto:designedbylowen@yahoo.com">designedbylowen@yahoo.com</a>
+                </span>
+              </div>
+              <div class="contact-chip">
+                <span class="label"></span>
+                <span class="value">
+                  <!-- Replace with your handle link -->
+                  <a href="https://instagram.com/designedbylowen" target="_blank">@designedbylowen</a>
+                </span>
+              </div>
+            </div>
+
+            <p class="contact-hint">
+              Include the sport, league, dates, and what you need (graphics,
+              photos, or both) and I’ll follow up with details and pricing.
+            </p>
+          </div>
+
+          <!-- Note: this is a front-end only form. 
+               To actually send messages you'll connect it to email or a service. -->
+          <form action="https://formsubmit.co/designedbylowen@yahoo.com" method="POST">
+
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="table">
+
+  <div class="field">
+    <label for="name">Name / Team</label>
+    <input id="name" name="name" type="text" required />
+  </div>
+
+  <div class="field">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required />
+  </div>
+
+  <div class="field">
+    <label for="details">Project details</label>
+    <textarea id="details" name="details" rows="4" required></textarea>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Send</button>
+</form>
+
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> Lowen Fleming. All rights reserved.</span>
+      <span>Site design & code by Lowen.</span>
+    </footer>
+  </div>
+
+  <script>
+    // Mobile nav toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("show");
+    });
+
+    // Close nav on click (mobile)
+    navLinks.addEventListener("click", (e) => {
+      if (e.target.tagName === "A") {
+        navLinks.classList.remove("show");
+      }
+    });
+
+    // Portfolio filtering
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        projectCards.forEach((card) => {
+          const category = card.dataset.category;
+          if (filter === "all" || category === filter) {
+            card.classList.remove("hidden");
+          } else {
+            card.classList.add("hidden");
+          }
+        });
+      });
+    });
+
+    // Year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
